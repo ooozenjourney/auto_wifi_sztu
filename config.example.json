@@ -1,0 +1,30 @@
+{
+  "portal_url": "http://172.19.0.5/",
+  "username": null,
+  "password": null,
+  "password_dpapi": null,
+  "isp_provider": "中国联通",
+  "max_login_attempts": 0,
+  "trigger_mode": "internet_down",
+  "portal_reachable_required": false,
+  "check_interval_seconds": 20,
+  "login_cooldown_seconds": 60,
+  "autofill_wait_seconds": 8,
+  "navigation_timeout_ms": 15000,
+  "goto_retries": 3,
+  "internet_timeout_seconds": 4,
+  "max_backoff_seconds": 300,
+  "show_browser": true,
+  "user_data_dir": "chrome-profile",
+  "artifacts_dir": "artifacts",
+  "log_file": "logs/autowifi.log",
+  "log_level": "INFO",
+  "selectors": {
+    "username_selector": null,
+    "password_selector": null,
+    "submit_selector": null,
+    "agree_checkbox_selector": null,
+    "provider_selector": null
+  },
+  "success_keywords": []
+}

@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.mypy_cache/
+.pytest_cache/
+
+# venv
+.venv/
+
+# Playwright / PyInstaller artifacts
+build/
+dist/
+*.spec.user
+
+# Runtime data (do not commit)
+logs/
+artifacts/
+chrome-profile/
+
+# Secrets / local config
+config.json
+
